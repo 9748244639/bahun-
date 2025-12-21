@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1f8f4c, #2ecc71);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: #ffffff;
+            width: 100%;
+            max-width: 900px;
+            border-radius: 10px;
+            padding: 30px 40px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1f8f4c;
+            margin-bottom: 10px;
+        }
+
+        p.subtitle {
+            text-align: center;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            margin: 25px 0 10px;
+            color: #1f8f4c;
+            border-left: 5px solid #2ecc71;
+            padding-left: 10px;
+            font-size: 18px;
+        }
+
+        .form-group {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        label {
+            font-size: 14px;
+            color: #333;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+            outline: none;
+            transition: border 0.3s;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border-color: #2ecc71;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        .submit-btn {
+            margin-top: 25px;
+            width: 100%;
+            padding: 14px;
+            background: #1f8f4c;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .submit-btn:hover {
+            background: #166d39;
+            transform: translateY(-2px);
+            padding: 12px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+            font-size:20px;
+            color: #777;
+        }
+    
+    </style>
+</head>
+<body>
+        
+
+<div class="container">
+    <h1>Employee Job Application</h1>
+    <p class="subtitle">Fill in your CV details to apply for employment</p>
+
+    <div class="section-title">Personal Information</div>
+    <div class="form-group">
+        <div>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+        </div>
+        <div>
+            <label>Email Address</label>
+            <input type="email" placeholder="sss@email.com" required>
+        </div>
+        <div>
+            <label>Phone Number</label>
+            <input type="tel" placeholder="+977-XXXXXXXXXX" required>
+        </div>
+        <div>
+            <label>Date of Birth</label>
+            <input type="date">
+        </div>
+    </div>
+
+
+    <div class="section-title">Job Details</div>
+    <div class="form-group">
+        <div>
+            <label>Position Applied For</label>
+            <select>
+                <option>Select Position</option>
+                <option>Web Developer</option>
+                <option>UI/UX Designer</option>
+                <option>Software Engineer</option>
+                <option>Hardware Engineer</option>
+                <option>App Devloper</option>
+                <option>Cyber Security</option>
+                <option>Database Admin</option>
+                <option>Intern</option>
+            </select>
+        </div>
+        <div>
+            <label>Employment Type</label>
+            <select>
+                <option>Full Time</option>
+                <option>Part Time</option>
+                
+                <option>Internship</option>
+            </select>
+        </div>
+    </div>
+
+
+    <div class="section-title">Education</div>
+    <div class="form-group">
+        <div>
+            <label>Highest Qualification</label>
+            <input type="text" placeholder="Bachelor / Master / Diploma">
+        </div>
+        <div>
+            <label>Institution</label>
+            <input type="text" placeholder="College / University Name">
+        </div>
+    </div>
+
+    
+    <div class="section-title">Skills</div>
+    <div class="form-group">
+        <div>
+            <label>Technical Skills</label>
+            <textarea rows="3" placeholder="HTML, CSS, JavaScript, etc."></textarea>
+        </div>
+        <div>
+            <label>Soft Skills</label>
+            <textarea rows="3" placeholder="Communication, Teamwork, Leadership"></textarea>
+        </div>
+    </div>
+
+    
+    <div class="section-title">Work Experience</div>
+    <div class="form-group">
+        <div>
+            <label>Years of Experience</label>
+            <input type="number" placeholder="e.g. 1">
+        </div>
+        <div>
+            <label>Previous Company</label>
+            <input type="text" placeholder="Company Name or write No">
+        </div>
+    </div>
+
+    
+    <button class="submit-btn">Submit</button>
+
+    <footer>
+        🌿 GreenPath.
+    </footer>
+</div>
+
+
+
+
+</body>
+</html>

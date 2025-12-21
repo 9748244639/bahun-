@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services | Greenpath Nepal</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background-color: #f8f9f4;
+      color: #2d3748;
+    }
+
+    .header {
+      background: #2e8b57;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 4px solid #e0e6d3;
+    }
+    .header h1 {
+      color: white;
+      font-size: 1.8rem;
+    }
+
+    nav {
+      background: #e8f5e9;
+      padding: 12px 0;
+      text-align: center;
+      border-bottom: 1px solid #c8e6c9;
+    }
+    nav a {
+      color: #1b5e20;
+      text-decoration: none;
+      padding: 10px 20px;
+      margin: 0 8px;
+      font-weight: 600;
+      border-radius: 20px;
+      display: inline-block;
+    }
+    nav a:hover {
+      background: #c8e6c9;
+      color: #004d00;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .container h2 {
+      color: #2e7d32;
+      margin-bottom: 30px;
+      font-size: 1.6rem;
+    }
+
+    .options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 30px;
+      width: 320px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      border: 1px solid #e0e6d3;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+    }
+
+    .card h3 {
+      color: #2d5a27;
+      margin-bottom: 15px;
+      font-size: 1.3rem;
+    }
+
+    .card p {
+      margin-bottom: 20px;
+      color: #555;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #388e3c;
+      color: white;
+      text-decoration: none;
+      padding: 10px 24px;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+
+    .btn:hover {
+      background: #2e7d32;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        width: 100%;
+      }
+      nav a {
+        display: block;
+        margin: 6px 0;
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Greenpath Nepal</h1>
+  </div>
+
+  <nav>
+    <a href="contact.html">Contact Details</a>
+    <a href="profile.html">Profile</a>
+  </nav>
+
+  <div class="container">
+    <h2>How can we help you today?</h2>
+
+    <div class="options">
+      <!-- For Organizations -->
+      <div class="card">
+        <h3>For Organizations</h3>
+        <p>Looking to hire skilled professionals or promote your green initiatives?</p>
+        <a href="organization.html" class="btn">Post a Job / Partner With Us</a>
+      </div>
+
+      <!-- For Job Seekers -->
+      <div class="card">
+        <h3>For Job Seekers</h3>
+        <p>Find eco-friendly jobs, internships, and career opportunities in Nepal.</p>
+        <a href="employee.html" class="btn">Browse Jobs / Upload CV</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

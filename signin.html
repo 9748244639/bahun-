@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign In</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1f8f4c, #2ecc71);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .signin-container {
+            background: white;
+            width: 380px;
+            padding: 35px 30px;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            animation: slideUp 1s ease;
+            position: relative;
+            overflow: hidden;}
+
+
+        .signin-container::before,
+        .signin-container::after {
+            content: "";
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(46, 204, 113, 0.2);
+        }
+
+        .signin-container::before {
+            width: 120px;
+            height: 120px;
+            top: -40px;
+            left: -40px;
+        }
+
+        .signin-container::after {
+            width: 150px;
+            height: 150px;
+            bottom: -60px;
+            right: -60px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #1f8f4c;
+            margin-bottom: 10px;
+            font-size: 25px;
+        }
+
+        p {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .input-group {
+            margin-bottom: 18px;
+        }
+
+        .input-group label {
+            font-size: 14px;
+            color: #333;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 12px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .input-group input:focus {
+            border-color: #2ecc71;
+            outline: none;
+            box-shadow: 0 0 5px rgba(46,204,113,0.5);
+        }
+
+        .signin-btn {
+            width: 100%;
+            padding: 12px;
+            background: #1f8f4c;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .signin-btn:hover {
+            background: #166d39;
+            transform: translateY(-2px);
+        }
+
+        .extras {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            margin-top: 12px;
+        }
+
+        .extras a {
+            text-decoration: none;
+            color: #1f8f4c;
+        }
+
+        .extras a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 18px;
+            color: #777;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="signin-container">
+    <h2>Welcome Back</h2>
+    <p>Login to continue</p>
+
+    <form>
+        <div class="input-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="example@email.com" required>
+        </div>
+
+        <div class="input-group">
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password" required>
+        </div>
+
+        <a href="p1.html">
+    <button class="signin-btn" type="button">Login</button>
+</a>
+
+        
+        <div class="extras">
+            <a href="#">Forgot password?</a>
+            <a href="#">Create account</a>
+        </div>
+    </form>
+
+    <footer>
+        🌿 GreenPath.
+    </footer>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Profile | Greenpath Nepal</title>
+  <style>
+    /* Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background-color: #f8f9f4;
+      color: #2d3748;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    .header {
+      background: #2e8b57; /* Forest green */
+      padding: 20px;
+      text-align: center;
+      border-bottom: 4px solid #e0e6d3;
+    }
+    .header h1 {
+      color: white;
+      font-size: 1.8rem;
+      font-weight: 600;
+    }
+
+    /* Navigation */
+    nav {
+      background: #e8f5e9; /* Soft mint green */
+      padding: 12px 0;
+      text-align: center;
+      border-bottom: 1px solid #c8e6c9;
+    }
+    nav a {
+      color: #1b5e20; /* Dark green */
+      text-decoration: none;
+      padding: 10px 24px;
+      margin: 0 8px;
+      font-weight: 600;
+      border-radius: 20px;
+      transition: background 0.2s, color 0.2s;
+      display: inline-block;
+    }
+    nav a:hover {
+      background: #c8e6c9;
+      color: #004d00;
+    }
+
+    /* Form Container */
+    .form-container {
+      max-width: 600px;
+      margin: 30px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+      border: 1px solid #e0e6d3;
+    }
+
+    /* Form styling */
+    .form-group {
+      margin-bottom: 20px;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #2d5a27;
+    }
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #c5d6b0;
+      border-radius: 6px;
+      background: #f9fbf6;
+      font-size: 16px;
+    }
+    .form-group input:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: #81c784;
+      background: white;
+    }
+
+    /* Gender radios */
+    .radio-group {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .radio-group label {
+      font-weight: normal;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+
+    /* Submit button */
+    .submit-btn {
+      background: #388e3c; /* Vibrant green */
+      color: white;
+      border: none;
+      padding: 12px 30px;
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .submit-btn:hover {
+      background: #2e7d32;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      nav a {
+        display: block;
+        margin: 6px 0;
+        padding: 10px;
+      }
+      .form-container {
+        margin: 20px 15px;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Greenpath Nepal</h1>
+  </div>
+
+  <nav>
+    <a href="contact.html">Contact Details</a>
+    <a href="services.html">Services</a>
+  </nav>
+
+  <div class="form-container">
+    <form>
+      <div class="form-group">
+        <label for="firstName">First Name</label>
+        <input type="text" id="firstName" placeholder="Enter first name" required />
+      </div>
+
+      <div class="form-group">
+        <label for="middleName">Middle Name</label>
+        <input type="text" id="middleName" placeholder="Enter middle name" />
+      </div>
+
+      <div class="form-group">
+        <label for="lastName">Last Name</label>
+        <input type="text" id="lastName" placeholder="Enter last name" required />
+      </div>
+
+      <div class="form-group">
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="your.email@example.com" required />
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="+977 98XXXXXXX" />
+      </div>
+
+      <div class="form-group">
+        <label for="address">District</label>
+        <select id="address">
+          <option value="">Select your district</option>
+          <option>KATHMANDU</option>
+          <option>LALITPUR</option>
+          <option>CHITWAN</option>
+          <option>POKHARA</option>
+          <option>GORKHA</option>
+          <option>LAMJUNG</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Gender</label>
+        <div class="radio-group">
+          <label><input type="radio" name="gender" value="male"> Male</label>
+          <label><input type="radio" name="gender" value="female"> Female</label>
+          <label><input type="radio" name="gender" value="other"> Other</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="document">Upload Document (e.g., CV)</label>
+        <input type="file" id="document" accept=".pdf,.doc,.docx" />
+      </div>
+
+      <button type="submit" class="submit-btn">Submit Profile</button>
+    </form>
+  </div>
+
+</body>
+</html>

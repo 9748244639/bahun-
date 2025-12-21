@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>For Organizations | Greenpath Nepal</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #f8f9f4;
+      color: #2d3748;
+      line-height: 1.6;
+    }
+
+    .header {
+      background: #2e8b57;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 4px solid #e0e6d3;
+    }
+    .header h1 {
+      color: white;
+      font-size: 1.8rem;
+    }
+
+    nav {
+      background: #e8f5e9;
+      padding: 12px 0;
+      text-align: center;
+      border-bottom: 1px solid #c8e6c9;
+    }
+    nav a {
+      color: #1b5e20;
+      text-decoration: none;
+      padding: 10px 20px;
+      margin: 0 8px;
+      font-weight: 600;
+      border-radius: 20px;
+      display: inline-block;
+    }
+    nav a:hover {
+      background: #c8e6c9;
+      color: #004d00;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .section {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      border: 1px solid #e0e6d3;
+    }
+
+    h2 {
+      color: #2e7d32;
+      margin-bottom: 18px;
+      font-size: 1.4rem;
+    }
+
+    p {
+      margin-bottom: 14px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 14px 0;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #2d5a27;
+    }
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #c5d6b0;
+      border-radius: 6px;
+      background: #f9fbf6;
+      font-size: 16px;
+    }
+    .form-group textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .btn {
+      background: #388e3c;
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .btn:hover {
+      background: #2e7d32;
+    }
+
+    .highlight {
+      background-color: #e8f5e9;
+      padding: 3px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    @media (max-width: 600px) {
+      nav a {
+        display: block;
+        margin: 6px 0;
+        padding: 10px;
+      }
+      .container {
+        padding: 0 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Greenpath Nepal</h1>
+  </div>
+
+  <nav>
+    <a href="contact.html">Contact Details</a>
+    <a href="services.html">Services</a>
+  </nav>
+
+  <div class="container">
+    <div class="section">
+      <h2>For Organizations: Hire Local Talent Across Nepal</h2>
+      <p>
+        At Greenpath Nepal, we believe **every Nepali who wants to work should have a job** — especially in their own community.
+      </p>
+      <p>
+        If you're an NGO, farm, cooperative, small business, municipality, or local enterprise looking to hire **honest, hardworking, and local people**, we’re here to help you connect — from Kathmandu to the remotest villages in Gorkha, Lamjung, or Chitwan.
+      </p>
+
+      <h3>How We Support You:</h3>
+      <ul>
+        <li>✅ <strong>Post job openings for free</strong> — no fees, ever.</li>
+        <li>✅ Reach **local job seekers** in your district: farmers, youth, women, skilled workers, and fresh graduates.</li>
+        <li>✅ Hire for roles in <span class="highlight">agriculture, livestock, nursery work, solar installation, health, education, construction, eco-tourism, and more</span>.</li>
+        <li>✅ Support **inclusive hiring** — we encourage opportunities for all, regardless of education level or background.</li>
+        <li>✅ Simple process — no complex portals. Just tell us your need, and we share it with people nearby.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Post a Job or Request Support</h2>
+      <p>
+        Fill out the form below, and our team will contact you within 2 working days to help you post your opportunity.
+      </p>
+
+      <form>
+        <div class="form-group">
+          <label for="orgName">Organization Name *</label>
+          <input type="text" id="orgName" placeholder="e.g. Shanti Agro Cooperative, Lamjung" required />
+        </div>
+
+        <div class="form-group">
+          <label for="contactPerson">Contact Person *</label>
+          <input type="text" id="contactPerson" placeholder="Full name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address (if available)</label>
+          <input type="email" id="email" placeholder="example@gmail.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" placeholder="+977 98XXXXXXXX or 01-XXXXXXX" required />
+        </div>
+
+        <div class="form-group">
+          <label for="district">District *</label>
+          <select id="district" required>
+            <option value="">Select your district</option>
+            <option>Kathmandu</option>
+            <option>Lalitpur</option>
+            <option>Bhaktapur</option>
+            <option>Chitwan</option>
+            <option>Kaski (Pokhara)</option>
+            <option>Gorkha</option>
+            <option>Lamjung</option>
+            <option>Makwanpur</option>
+            <option>Dhading</option>
+            <option>Nuwakot</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="jobType">What kind of work do you need help with? *</label>
+          <textarea id="jobType" placeholder="Example: 2 agriculture workers, 1 health assistant, solar panel installer, nursery caretaker, etc." required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Post Job Opportunity</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
